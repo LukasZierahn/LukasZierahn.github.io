@@ -23,7 +23,7 @@ My research interests include Bandits and Reinforcement Learning, both for regre
 
 <!-- Before that, I graduated with an MSc in "Data Science and Machine Learning" from [UCL](https://www.ucl.ac.uk/) with Distinction in 2021 and an BSc in "Mathematics" from [Lancaster University](https://www.lancaster.ac.uk/) with First-Class Honours in 2020. -->
 
-I am nonbinary <a class="nb-flag" href="https://en.wikipedia.org/wiki/Non-binary_gender" target="_blank" rel="noopener" title="Nonbinary pride flag" aria-label="Nonbinary pride flag, links to Wikipedia article on nonbinary gender"></a> and go by they/them pronouns. In my free time I enjoy playing guitar and [chess](https://lichess.org/@/YasoKuhl).
+I am <a href="https://en.wikipedia.org/wiki/Non-binary_gender" target="_blank" rel="noopener">nonbinary</a> <a class="nb-flag" href="https://en.wikipedia.org/wiki/Non-binary_gender" target="_blank" rel="noopener" title="Nonbinary pride flag" aria-label="Nonbinary pride flag, links to Wikipedia article on nonbinary gender"></a> and go by they/them pronouns. In my free time I enjoy playing guitar and [chess](https://lichess.org/@/YasoKuhl).
 
   </div>
   <img class="profile-photo" src="/assets/img/profile_square.jpg" alt="Lukas Zierahn">
