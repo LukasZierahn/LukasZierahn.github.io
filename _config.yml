@@ -21,7 +21,8 @@
 title: Lukas Zierahn
 email: lukas.zierahn@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Personal website of Lukas Zierahn.
+  Lukas Zierahn is a postdoc at CWI and Booking.com in Amsterdam. Publications, CV and contact details.
+tagline: Postdoc at CWI & Booking.com
 baseurl: "/" # the subpath of your site, e.g. /
 url: "https://lukaszierahn.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  LukasZierahn
